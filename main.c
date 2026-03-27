@@ -4,11 +4,14 @@
 extern unsigned long rdrand64();
 extern unsigned long rand(unsigned long min, unsigned long max);
 extern unsigned long strlen(char* string);
+extern char* itoa(long num);
 #define maxnum 10000
 #define poolsize 500000000
 
 int main() {
-    printf("%d", strlen("Stupid silly goobers")); /*
+    printf("%s", itoa(243));
+    //printf("%ld", someting);
+    /*
     int numericalData[maxnum] = {0};
     for (int i = 0; i < poolsize; i++) {
         unsigned long randnum = rand(0, maxnum - 1);
